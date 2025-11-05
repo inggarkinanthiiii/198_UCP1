@@ -20,3 +20,10 @@ module.exports = (sequelize, DataTypes) => {
     tanggalPesan: {
       type: DataTypes.DATE,
     },
+    lantai: {
+      type: DataTypes.INTEGER,
+    },
+  });
+
+  return Hotel;
+};
