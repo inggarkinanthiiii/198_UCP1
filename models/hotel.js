@@ -17,3 +17,6 @@ module.exports = (sequelize, DataTypes) => {
     fasilitas: {
       type: DataTypes.TEXT,
     },
+    tanggalPesan: {
+      type: DataTypes.DATE,
+    },
