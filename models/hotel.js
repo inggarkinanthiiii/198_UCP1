@@ -10,3 +10,7 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.STRING(50),
       allowNull: false,
     },
+    kapasitasTamu: {
+      type: DataTypes.INTEGER,
+      allowNull: false,
+    },
