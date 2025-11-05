@@ -5,3 +5,8 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.INTEGER,
       primaryKey: true,
       autoIncrement: true,
+    },
+    tipeKamar: {
+      type: DataTypes.STRING(50),
+      allowNull: false,
+    },
